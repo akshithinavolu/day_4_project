@@ -1,0 +1,31 @@
+body{
+    background-color: lightgrey;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    justify-content: space-around;
+
+}
+marquee{
+    border-radius: 20%;
+}
+.upcomming {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 5 5px 15px rgba(100, 16, 16, 0.1);
+    margin: 20px;
+    border: 20px solid #ccc;
+}
+.upcomming img {
+    border: 2px solid #000;
+    border-radius: 10px;    
+}
+.upcomming img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
